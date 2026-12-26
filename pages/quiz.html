@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="/Mini-projet/bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="/Mini-projet/css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-xl bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/Mini-projet/index.html">Le portfolio de Fatma</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+           <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+    <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+    <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+    <li class="nav-item"><a class="nav-link" href="experiences.html">Expériences</a></li>
+    <li class="nav-item"><a class="nav-link" href="evenements.html">Évènements</a></li>
+    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+    <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+    <li class="nav-item"><a class="nav-link active" aria-current="page" href="quiz.html">Quiz</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+</ul>
+        </div>
+    </div>
+</nav>
+
+<header class="entete text-white text-center py-5">
+    <div class="container">
+        <h1>Quiz : le développement web</h1>
+        <p class="lead mb-0">10 questions pour tester vos connaissances</p>
+    </div>
+</header>
+
+<main class="container my-5">
+    <form id="quizForm">
+        <div id="questions"></div>
+        <div class="text-center">
+            <button type="submit" class="btn btn-success btn-lg me-2">Valider</button>
+            <button type="reset" class="btn btn-outline-secondary btn-lg">Recommencer</button>
+        </div>
+    </form>
+    <div id="resultat" class="card shadow p-4 mt-4 d-none"></div>
+</main>
+
+<script src="/Mini-projet/js/quiz.js"></script>
+</body>
+</html>
