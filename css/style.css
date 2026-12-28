@@ -1,7 +1,7 @@
-/* Titre du site */
+/*titre le portfolio de fatma*/
 .navbar-brand {
-  font-weight: bold;
-  color: #0f6e6e;
+    font-weight: bold;
+    color: #0f6e6e;
 }
 /* Liens du menu en noir */
 .navbar-nav .nav-link {
@@ -18,12 +18,13 @@ body { background: linear-gradient(160deg, #e3f2f1, #ffffff); min-height: 100vh;
 
 /* Menu */
 .navbar { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); }
-.navbar-brand { font-weight: bold; color: #0f6e6e; }
+
 .navbar-nav .nav-link { color: #222; }
 .navbar-nav .nav-link.active, .navbar-nav .nav-link:hover { color: #0f6e6e; border-bottom: 2px solid #0f6e6e; }
 
 /* Carte */
-.section { max-width: 750px; margin: 40px auto; border: none; border-top: 6px solid #0f6e6e; border-radius: 20px; }
+
+.section { max-width: 750px;  margin: 40px auto; border: none; border-top: 6px solid #0f6e6e; border-radius: 20px; }
 .photo { width: 180px; height: 180px; object-fit: cover; border: 5px solid #0f6e6e; padding: 4px; }
 h1 { color: #0f6e6e; font-size: 2rem; }
 
@@ -43,13 +44,15 @@ footer { margin-top: auto; padding: 20px 0; }
 /*style page compétences*/
 .ligne { background: #fff; border-left: 8px solid #0f6e6e; transition: transform .2s, background-color .2s, color .2s; }
         .ligne:hover { transform: translateX(12px); background: #0f4c5c; color: #fff; }
+        <!--h2 hérite la méme couleur de parent-->
         .ligne h2 { color: inherit; }
         .ligne .badge { background: #e0f0f0; color: #0f4c5c; font-size: 1rem; }
 /*Style experience*/
 .frise { border-left: 4px solid #0f6e6e; padding-left: 2rem; }
         .etape { position: relative; border: 0; transition: transform .2s; }
         .etape:hover { transform: translateX(10px); }
-        .etape::before { content: ""; position: absolute; left: calc(-2rem - 12px); top: 1.8rem; width: 20px; height: 20px; border-radius: 50%; background: #0f6e6e; }
+        /* le rond : placé par rapport à la carte */
+        .etape::before { content: ""; position:absolute; left: calc(-2rem - 12px); top: 1.8rem; width: 20px; height: 20px; border-radius: 50%; background: #0f6e6e; }
         .etape h2 { color: #0f4c5c; }
         .etape .badge { background: #e0f0f0; color: #0f4c5c; }
 /*Style page événnements*/
@@ -67,8 +70,10 @@ footer { margin-top: auto; padding: 20px 0; }
         .matiere { background: #fff; border-bottom: 4px solid #0f6e6e; border-radius: .8rem; transition: .25s; }
         .matiere:hover { background: #0f4c5c; color: #fff; transform: translateY(-6px); }
         .projet { border: 0; border-top: 6px solid #0f6e6e; border-radius: 1rem; transition: .25s; }
+        /* Au survol : la carte monte de 6 px avec une grande ombre verte */
         .projet:hover { transform: translateY(-6px); box-shadow: 0 1rem 2rem rgba(15, 76, 92, .3) !important; }
         .projet .badge { background: #e0f0f0; color: #0f4c5c; }
+        /*cursor ywali transfrmaer en main*/
         summary { cursor: pointer; font-weight: 600; color: #0f6e6e; }
 /*style page passions*/
   h2.titre { color: #0f4c5c; }
@@ -76,9 +81,13 @@ footer { margin-top: auto; padding: 20px 0; }
         .passion:hover .bulle { transform: scale(1.15) rotate(10deg); }
         .sport { border: 0; border-radius: 1.2rem; transition: .3s; }
         .sport:hover { background: #0f4c5c; color: #fff; transform: translateY(-8px); }
+        /* Étiquettes des qualités, placées côte à côte */
         .qualite { display: inline-block; background: #fff; color: #0f4c5c; border: 2px solid #0f6e6e; transition: .25s; }
         .qualite:hover { background: #0f6e6e; color: #fff; transform: scale(1.08); }
 /*Style page témoignages*/
  .temoignage { border: 0; border-left: 8px solid #0f6e6e; border-radius: 1rem; }
         .point { border: 0; border-radius: 1rem; transition: .3s; }
         .point:hover { background: #0f4c5c; color: #fff; transform: translateY(-8px); }
+
+
+
